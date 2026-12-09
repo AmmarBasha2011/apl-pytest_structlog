@@ -1,20 +1,20 @@
 {
-  "name": "pytest_structlog",
-  "package": "pytest-structlog",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_structlog — مكتبة pytest_structlog للغة APL للغة APL",
-  "description": "مكتبة pytest_structlog للغة APL. كلمات عربية للغة APL تلف حزمة pytest_structlog.",
-  "entry": "pytest_structlog_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-structlog"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_structlog"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_structlog"
+ "name": "pytest_structlog",
+ "package": "pytest-structlog",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_structlog للغة APL",
+ "description": "مكتبة pytest_structlog للغة APL. كلمات عربية للغة APL تلف حزمة pytest_structlog.",
+ "entry": "pytest_structlog_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-structlog"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_structlog"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_structlog"
 }
